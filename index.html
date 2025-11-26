@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Журневич Даниил — Программист</title>
+  <meta name="description" content="Портфолио Журневича Даниила: проекты, навыки, опыт разработки программного обеспечения.">
+  <style>
+    :root {
+      --bg: #0f1216;
+      --fg: #e8ecf1;
+      --muted: #9aa4af;
+      --accent: #4db6ff;
+      --card: #151a20;
+      --border: #233040;
+      --link: #7bd389;
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    .light {
+      --bg: #f7f9fc;
+      --fg: #0e1621;
+      --muted: #5b6b7c;
+      --accent: #1a7bd6;
+      --card: #ffffff;
+      --border: #e4e9ef;
+      --link: #16794f;
+      --shadow: 0 10px 24px rgba(17, 24, 39, 0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0 24px; }
+    .brand { display: flex; align-items: center; gap: 16px; }
+    .avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg,#4db6ff,#7bd389); box-shadow: var(--shadow); }
+    .title { line-height: 1.2; }
+    h1 { margin: 0; font-size: 28px; }
+    .subtitle { margin-top: 4px; color: var(--muted); font-size: 15px; }
+    .actions { display: flex; gap: 12px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--fg); box-shadow: var(--shadow); }
+    .btn:hover { filter: brightness(1.08); }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 860px) {
+      .grid { grid-template-columns: 1.3fr 0.7fr; }
+    }
+    section.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); }
+    section.card h2 { margin: 0 0 12px; font-size: 20px; }
+    p { margin: 8px 0 12px; color: var(--fg); }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 10px 0; border-top: 1px dashed var(--border); }
+    li:first-child { border-top: none; }
+    .skill { display: flex; justify-content: space-between; align-items: center; }
+    .tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; background: rgba(77,182,255,0.12); color: var(--accent); border: 1px solid rgba(77,182,255,0.3); font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .project { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    .project a.repo { color: var(--link); }
+    .meta { color: var(--muted); font-size: 13px; }
+    footer { margin-top: 24px; padding: 18px 0; color: var(--muted); text-align: center; font-size: 13px; }
+    .theme { cursor: pointer; user-select: none; }
+    .hero {
+      background: linear-gradient(135deg, rgba(77,182,255,0.14), rgba(123,211,137,0.10));
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .nowrap { white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div class="container" id="app">
+    <header>
+      <div class="brand">
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="title">
+          <h1>Журневич Даниил</h1>
+          <div class="subtitle">Программист • Backend/Systems • C++/C/Go/Python</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn theme" id="themeBtn" aria-label="Сменить тему">🌓 Тема</button>
+        <a class="btn" href="#contacts">✉️ Контакты</a>
+        <a class="btn" href="resume.pdf" download>📄 Резюме</a>
+      </div>
+    </header>
+
+    <div class="hero">
+      <p><strong>О себе:</strong> Разрабатываю высоконагруженные и надёжные сервисы, оптимизирую ядро и сетевые подсистемы, люблю чистую архитектуру и измеримый перформанс. Пишу понятные инструменты и документацию, ценю минимализм и корректность.</p>
+      <div class="tags">
+        <span class="tag">Алгоритмы</span>
+        <span class="tag">Сетевое программирование</span>
+        <span class="tag">Низкоуровневый код</span>
+        <span class="tag">Микросервисы</span>
+        <span class="tag">DevOps</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="projects-title">
+        <h2 id="projects-title">Проекты</h2>
+        <ul>
+          <li>
+            <div class="project">
+              <div>
+                <a class="repo" href="https://github.com/username/highload-cache" target="_blank" rel="noopener">Highload Cache</a>
+                <div class="meta">C++20, lock-free структуры, LRU/LFU, Prometheus метрики, >100K RPS</div>
+                <p>Кэш с низкой латентностью и поддержкой горячего обновления конфигурации. Фокус на предсказуемом времени доступа.</p>
+                <div class="tags">
+                  <span class="tag">C++20</span><span class="tag">Lock-free</span><span class="tag">Prometheus</span>
+                </div>
+              </div>
+              <div class="mono nowrap">2024 →</div>
+            </div>
+          </li>
+          <li>
+            <div class="project">
+              <div>
+                <a class="repo" href="https://github.com/username/net-probe" target="_blank" rel="noopener">Net Probe</a>
+                <div class="meta">Go, eBPF, gRPC, Grafana</div>
+                <p>Инструмент наблюдаемости сетевого стека с eBPF-хукками и визуализацией метрик.</p>
+                <div class="tags">
+                  <span class="tag">Go</span><span class="tag">eBPF</span><span class="tag">Observability</span>
+                </div>
+              </div>
+              <div class="mono nowrap">2023</div>
+            </div>
+          </li>
+          <li>
+            <div class="project">
+              <div>
+                <a class="repo" href="https://github.com/username/numlib" target="_blank" rel="noopener">NumLib</a>
+                <div class="meta">C, SIMD, BLAS совместимость</div>
+                <p>Библиотека численных методов с векторизацией, упором на стабильность и контроль ошибок.</p>
+                <div class="tags">
+                  <span class="tag">C</span><span class="tag">SIMD</span><span class="tag">Numerics</span>
+                </div>
+              </div>
+              <div class="mono nowrap">2022</div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="skills-title">
+        <h2 id="skills-title">Навыки</h2>
+        <ul>
+          <li class="skill"><span><strong>Языки:</strong> C++ (17/20), C, Go, Python, Bash</span><span class="meta">ежедневно</span></li>
+          <li class="skill"><span><strong>Инструменты:</strong> Git, Docker, Kubernetes, Nginx, PostgreSQL, Redis</span><span class="meta">уверенно</span></li>
+          <li class="skill"><span><strong>Области:</strong> сети, многопоточность, профилирование, оптимизация</span><span class="meta">в проде</span></li>
+          <li class="skill"><span><strong>Паттерны:</strong> DDD, CQRS, Hexagonal, Clean Architecture</span><span class="meta">практикую</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="experience-title">
+      <h2 id="experience-title">Опыт</h2>
+      <ul>
+        <li>
+          <strong>Senior Backend Engineer</strong> • ООО «ПримерТех» • Минск
+          <div class="meta">2022 — наст. время</div>
+          <p>Проектирование и разработка сервисов с миллионами запросов/день, оптимизация базы данных и очередей.</p>
+        </li>
+        <li>
+          <strong>Systems Developer</strong> • «CoreLabs»
+          <div class="meta">2020 — 2022</div>
+          <p>Работа с сетевым стеком, интеграция eBPF, построение пайплайнов наблюдаемости.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="education-title">
+      <h2 id="education-title">Образование</h2>
+      <ul>
+        <li><strong>БГУИР</strong> • Программное обеспечение информационных технологий • <span class="meta">2016 — 2020</span></li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="contacts-title" id="contacts">
+      <h2 id="contacts-title">Контакты</h2>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:d.zhurnevich@example.com">d.zhurnevich@example.com</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/username" target="_blank" rel="noopener">github.com/username</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/username" target="_blank" rel="noopener">linkedin.com/in/username</a></li>
+        <li><strong>Telegram:</strong> <a href="https://t.me/username" target="_blank" rel="noopener">@username</a></li>
+        <li><strong>Город:</strong> Минск, Беларусь</li>
+      </ul>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Журневич Даниил — все права защищены
+    </footer>
+  </div>
+
+  <script>
+    // Текущий год
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Смена темы: light/dark, сохранение в localStorage
+    const app = document.getElementById('app');
+    const btn = document.getElementById('themeBtn');
+    const saved = localStorage.getItem('theme');
+    if (saved === 'light') app.classList.add('light');
+    btn.addEventListener('click', () => {
+      app.classList.toggle('light');
+      localStorage.setItem('theme', app.classList.contains('light') ? 'light' : 'dark');
+    });
+
+    // Утончённый UX: кнопка резюме предупреждает, если файла нет
+    document.querySelectorAll('a[href="resume.pdf"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        fetch('resume.pdf', { method: 'HEAD' }).then(r => {
+          if (r.ok) window.location.href = 'resume.pdf';
+          else alert('Файл резюме не найден рядом с index.html. Добавьте resume.pdf в корень.');
+        }).catch(() => alert('Не удалось проверить файл резюме. Убедитесь, что resume.pdf доступен.'));
+      });
+    });
+  </script>
+</body>
+</html>
